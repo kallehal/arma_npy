@@ -1,4 +1,4 @@
-# Armadillo → NumPy .npy helper
+# Armadillo -> NumPy .npy helper
 
 ## Usage
 
@@ -8,6 +8,7 @@
 
 int main() {
     arma::mat A = arma::randu<arma::mat>(4, 4);
+    // Column major by default
     arma_npy::save_npy("matrix_col.npy", A);
     arma_npy::save_npy("matrix_row.npy", A, arma_npy::StorageOrder::RowMajor);
 }
