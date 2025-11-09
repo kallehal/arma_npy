@@ -17,13 +17,13 @@ int main() {
     };
 
     try {
-        arma_npy::save_npy("col_major.npy", A, arma_npy::StorageOrder::ColumnMajor);
+        arma_npy::save_npy("col_major.npy", A);
         report("col_major.npy", A.n_rows, A.n_cols);
 
         arma_npy::save_npy("row_major.npy", A, arma_npy::StorageOrder::RowMajor);
         report("row_major.npy", A.n_rows, A.n_cols);
 
-        arma_npy::save_npy("complex_col_major.npy", C, arma_npy::StorageOrder::ColumnMajor);
+        arma_npy::save_npy("complex_col_major.npy", C);
         report("complex_col_major.npy", C.n_rows, C.n_cols);
 
         arma_npy::save_npy("complex_row_major.npy", C, arma_npy::StorageOrder::RowMajor);
